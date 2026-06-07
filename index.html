@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaming Zone</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#121212;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+    background:linear-gradient(90deg,#0f0f0f,#1f1f1f);
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    color:#bbb;
+}
+
+.games{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:#1e1e1e;
+    border-radius:15px;
+    overflow:hidden;
+    width:300px;
+    box-shadow:0 0 15px rgba(0,255,255,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin:15px;
+}
+
+.card p{
+    margin:15px;
+    color:#ccc;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎮 Gaming Zone</h1>
+    <p>Welcome to my gaming website</p>
+</header>
+
+<section class="games">
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e" alt="Call of Duty">
+    <h2>Call of Duty</h2>
+    <p>Fast-paced action and multiplayer battles.</p>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420" alt="GTA 5">
+    <h2>GTA 5</h2>
+    <p>Open-world adventures in Los Santos.</p>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f" alt="Free Fire">
+    <h2>Free Fire</h2>
+    <p>Battle royale action on mobile and PC.</p>
+</div>
+
+</section>
+
+<footer>
+    © 2026 Gaming Zone
+</footer>
+
+</body>
+</html>
